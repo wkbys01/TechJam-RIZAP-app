@@ -40,6 +40,31 @@ docker-compose up --build
 - フロントエンド: http://localhost:3100
 - バックエンドAPI: http://localhost:8100
 
+## ブランチ命名規則
+
+ブランチ名はプレフィックス、作業者名、簡潔な説明で構成します：
+
+### 形式
+```
+プレフィックス/作業者名/機能名
+```
+
+### プレフィックス
+- `feature/` 新機能の開発
+- `fix/` バグ修正
+- `docs/` ドキュメントのみの変更
+- `refactor/` リファクタリング
+
+### 命名例
+```bash
+feature/tanaka/user-login
+feature/suzuki/ai-chat-interface
+fix/sato/login-error
+fix/tanaka/api-connection
+docs/yamada/setup-guide
+refactor/suzuki/api-structure
+```
+
 ## コミットメッセージ規約
 
 プレフィックスを使用してコミットの種類を明確にします：
